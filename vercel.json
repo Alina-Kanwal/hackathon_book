@@ -1,20 +1,18 @@
 {
+  "version": 2,
   "builds": [
     {
       "src": "package.json",
       "use": "@vercel/static-build",
       "config": {
-        "distDir": "website/build"
+        "distDir": "."
       }
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "/website/build/$1"
+      "dest": "/$1"
     }
-  ],
-  "github": {
-    "silent": true
-  }
+  ]
 }
